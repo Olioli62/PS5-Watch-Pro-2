@@ -1,8 +1,8 @@
-# PS5 Watch Pro V2.4
+# PS5 Watch Pro V2.5
 
-- Sélecteur PS5 Standard / PS5 Pro.
-- Seuils indépendants jusqu’à 1 500 €.
-- Connecteur Boulanger spécialisé qui cible le prix principal et ignore éco-participation, cagnotte, mensualités, reprise et notes.
-- Connecteurs Fnac distincts Standard / Pro.
-- Historique séparé par modèle.
+- Aucun plafond pour la détection des prix.
+- Seuils d’alerte toujours limités à 1 500 €.
+- Affichage du vendeur avec chaque prix.
+- Connecteur Boulanger renforcé pour sélectionner l’offre principale et ignorer reprise, mensualités, cagnotte et éco-participation.
+- Sélecteur PS5 Standard / PS5 Pro et historiques séparés.
 - Volume Railway : `/app/data`.
