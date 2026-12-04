@@ -1,15 +1,17 @@
 {
   "id": "/",
-  "name": "PS5 Watch Pro",
+  "name": "PS5 Watch Pro V2",
   "short_name": "PS5 Watch",
-  "description": "Surveillance de prix et disponibilite de la PS5 Standard",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#060b18",
-  "theme_color": "#060b18",
+  "background_color": "#060a16",
+  "theme_color": "#070b18",
   "icons": [
-    {"src":"/icon-192.svg","sizes":"any","type":"image/svg+xml","purpose":"any"},
-    {"src":"/icon-512.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
   ]
 }

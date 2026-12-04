@@ -1,21 +1,37 @@
 {
-  "threshold": 500,
-  "intervalMinutes": 30,
+  "version": 2,
+  "threshold": 450,
+  "lastScanAt": null,
   "sources": [
     {
-      "id": "fnac-standard",
-      "name": "Fnac - PS5 Standard",
+      "id": "psdirect",
+      "name": "PlayStation Direct",
+      "url": "https://direct.playstation.com/fr-fr/hardware",
+      "enabled": true
+    },
+    {
+      "id": "boulanger",
+      "name": "Boulanger",
+      "url": "https://www.boulanger.com/ref/9001068710",
+      "enabled": true
+    },
+    {
+      "id": "darty",
+      "name": "Darty",
+      "url": "https://www.darty.com/nav/achat/console_jeux/univers_ps5/console_ps5/sony_ps5_standard_e.html",
+      "enabled": true
+    },
+    {
+      "id": "fnac",
+      "name": "Fnac",
       "url": "https://www.fnac.com/n550612/PS5/Consoles-PS5-Standard",
-      "enabled": true,
-      "include": [
-        "PS5",
-        "Standard"
-      ],
-      "exclude": [
-        "reconditionné",
-        "occasion",
-        "câble"
-      ]
+      "enabled": true
+    },
+    {
+      "id": "micromania",
+      "name": "Micromania",
+      "url": "https://www.micromania.fr/search?q=console%20ps5%20standard",
+      "enabled": true
     }
   ],
   "history": []
