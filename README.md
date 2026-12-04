@@ -1,3 +1,3 @@
-# PS5 Watch Pro V2.2
+# PS5 Watch Pro V2.3
 
-Correction des prix à quatre chiffres Fnac/Darty et seuil réglable jusqu’à 1 500 €. Volume Railway : `/app/data`.
+Sélecteur PS5 Standard / PS5 Pro, seuils indépendants jusqu’à 1 500 €, connecteurs Fnac spécialisés et historique séparé par modèle. Volume Railway : `/app/data`.

@@ -1,50 +1,16 @@
 {
-  "version": "2.2",
-  "threshold": 450,
-  "lastScanAt": null,
+  "version": "2.3",
+  "model": "standard",
+  "thresholds": {"standard": 700, "pro": 1000},
+  "lastScanAt": {"standard": null, "pro": null},
   "sources": [
-    {
-      "id": "psdirect",
-      "name": "PlayStation Direct",
-      "url": "https://direct.playstation.com/fr-fr/hardware",
-      "enabled": true
-    },
-    {
-      "id": "boulanger",
-      "name": "Boulanger",
-      "url": "https://www.boulanger.com/ref/9001068710",
-      "enabled": true
-    },
-    {
-      "id": "darty",
-      "name": "Darty",
-      "url": "https://www.darty.com/nav/achat/console_jeux/univers_ps5/console_ps5/sony_ps5_standard_e.html",
-      "enabled": true
-    },
-    {
-      "id": "fnac",
-      "name": "Fnac",
-      "url": "https://www.fnac.com/n550612/PS5/Consoles-PS5-Standard",
-      "enabled": true
-    },
-    {
-      "id": "micromania",
-      "name": "Micromania",
-      "url": "https://www.micromania.fr/search?q=console%20ps5%20standard",
-      "enabled": true
-    },
-    {
-      "id": "carrefour",
-      "name": "Carrefour",
-      "url": "https://www.carrefour.fr/s?q=ps5+standard",
-      "enabled": true
-    },
-    {
-      "id": "amazon",
-      "name": "Amazon",
-      "url": "https://www.amazon.fr/s?k=ps5+console+standard+neuf",
-      "enabled": true
-    }
+    {"id":"psdirect","name":"PlayStation Direct","enabled":true,"urls":{"standard":"https://direct.playstation.com/fr-fr/hardware","pro":"https://direct.playstation.com/fr-fr/hardware"}},
+    {"id":"boulanger","name":"Boulanger","enabled":true,"urls":{"standard":"https://www.boulanger.com/ref/9001068710","pro":"https://www.boulanger.com/ref/000000000001230556"}},
+    {"id":"darty","name":"Darty","enabled":true,"urls":{"standard":"https://www.darty.com/nav/achat/console_jeux/univers_ps5/console_ps5/sony_ps5_standard_e.html","pro":"https://www.darty.com/nav/achat/console_jeux/univers_ps5/console_ps5/sony_ps5_pro.html"}},
+    {"id":"fnac","name":"Fnac","enabled":true,"urls":{"standard":"https://www.fnac.com/Console-Sony-PS5-Slim-Edition-Standard-Blanc-et-Noir/a22038413/w-4","pro":"https://www.fnac.com/Console-Sony-PS5-Pro-Blanc-et-Noir/a20901133/w-4"}},
+    {"id":"micromania","name":"Micromania","enabled":true,"urls":{"standard":"https://www.micromania.fr/search?q=console%20ps5%20standard","pro":"https://www.micromania.fr/search?q=console%20ps5%20pro"}},
+    {"id":"carrefour","name":"Carrefour","enabled":true,"urls":{"standard":"https://www.carrefour.fr/s?q=ps5+standard","pro":"https://www.carrefour.fr/s?q=ps5+pro"}},
+    {"id":"amazon","name":"Amazon","enabled":true,"urls":{"standard":"https://www.amazon.fr/s?k=ps5+console+standard+neuf","pro":"https://www.amazon.fr/s?k=console+ps5+pro+neuve"}}
   ],
-  "history": []
+  "history": {"standard": [], "pro": []}
 }
