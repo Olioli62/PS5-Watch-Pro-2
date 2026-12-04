@@ -1,0 +1,22 @@
+{
+  "threshold": 500,
+  "intervalMinutes": 30,
+  "sources": [
+    {
+      "id": "fnac-standard",
+      "name": "Fnac - PS5 Standard",
+      "url": "https://www.fnac.com/n550612/PS5/Consoles-PS5-Standard",
+      "enabled": true,
+      "include": [
+        "PS5",
+        "Standard"
+      ],
+      "exclude": [
+        "reconditionné",
+        "occasion",
+        "câble"
+      ]
+    }
+  ],
+  "history": []
+}
