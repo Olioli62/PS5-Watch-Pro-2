@@ -1,7 +1,7 @@
 {
-  "version": 2,
+  "version": "2.1",
   "threshold": 450,
-  "lastScanAt": null,
+  "lastScanAt": "2026-12-04T20:10:01.086Z",
   "sources": [
     {
       "id": "psdirect",
@@ -32,7 +32,24 @@
       "name": "Micromania",
       "url": "https://www.micromania.fr/search?q=console%20ps5%20standard",
       "enabled": true
+    },
+    {
+      "id": "carrefour",
+      "name": "Carrefour",
+      "url": "https://www.carrefour.fr/s?q=ps5+standard",
+      "enabled": true
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "url": "https://www.amazon.fr/s?k=ps5+console+standard+neuf",
+      "enabled": true
     }
   ],
-  "history": []
+  "history": [
+    {
+      "at": "2026-12-04T20:10:01.086Z",
+      "bestPrice": null
+    }
+  ]
 }
