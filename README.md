@@ -1,8 +1,3 @@
-# PS5 Watch Pro V2.5
+# PS5 Watch Pro V2.6
 
-- Aucun plafond pour la détection des prix.
-- Seuils d’alerte toujours limités à 1 500 €.
-- Affichage du vendeur avec chaque prix.
-- Connecteur Boulanger renforcé pour sélectionner l’offre principale et ignorer reprise, mensualités, cagnotte et éco-participation.
-- Sélecteur PS5 Standard / PS5 Pro et historiques séparés.
-- Volume Railway : `/app/data`.
+Connecteur Boulanger refait autour des données structurées JSON/JSON-LD et des objets d’offre, sans sélection de prix par proximité textuelle. Affichage vendeur + prix, détection sans plafond, seuil d’alerte jusqu’à 1 500 €.
