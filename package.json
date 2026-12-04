@@ -1,8 +1,7 @@
 {
-  "name": "ps5-watch-pro",
-  "version": "1.0.0",
+  "name": "ps5-watch-pro-v2",
+  "version": "2.1.0",
   "private": true,
-  "description": "Surveillance de prix PS5 Standard",
   "scripts": {
     "start": "node server.js"
   },
