@@ -1,7 +1,7 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "threshold": 450,
-  "lastScanAt": "2026-12-04T20:10:01.086Z",
+  "lastScanAt": null,
   "sources": [
     {
       "id": "psdirect",
@@ -46,10 +46,5 @@
       "enabled": true
     }
   ],
-  "history": [
-    {
-      "at": "2026-12-04T20:10:01.086Z",
-      "bestPrice": null
-    }
-  ]
+  "history": []
 }

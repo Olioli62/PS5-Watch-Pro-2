@@ -1,5 +1,3 @@
-# PS5 Watch Pro V2
+# PS5 Watch Pro V2.2
 
-Version Railway multisources avec historique, seuil persistant, filtres PS5 Standard, états de source protégée et interface PWA.
-
-Volume Railway : `/app/data`. Healthcheck : `/health`.
+Correction des prix à quatre chiffres Fnac/Darty et seuil réglable jusqu’à 1 500 €. Volume Railway : `/app/data`.
