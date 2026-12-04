@@ -1,5 +1,5 @@
 {
-  "version": "2.6",
+  "version": "2.7",
   "model": "pro",
   "thresholds": {
     "standard": 700,
@@ -53,24 +53,32 @@
       "urls": {
         "standard": "https://www.micromania.fr/search?q=console%20ps5%20standard",
         "pro": "https://www.micromania.fr/search?q=console%20ps5%20pro"
-      }
+      },
+      "mode": "manual",
+      "note": "Source à configurer : aucune fiche console officielle fiable n’a été validée."
     },
     {
       "id": "carrefour",
       "name": "Carrefour",
       "enabled": true,
       "urls": {
-        "standard": "https://www.carrefour.fr/s?q=ps5+standard",
-        "pro": "https://www.carrefour.fr/s?q=ps5+pro"
-      }
+        "standard": "https://www.carrefour.fr/p/console-ps5-standard-sony-0711719424994",
+        "pro": "https://www.carrefour.fr/p/console-ps5-pro-sony-0711719595472"
+      },
+      "mode": "direct"
     },
     {
       "id": "amazon",
       "name": "Amazon",
       "enabled": true,
       "urls": {
-        "standard": "https://www.amazon.fr/s?k=ps5+console+standard+neuf",
-        "pro": "https://www.amazon.fr/s?k=console+ps5+pro+neuve"
+        "standard": "",
+        "pro": "https://www.amazon.fr/Playstation-CFI-7021-PlayStation-Pro/dp/B0DJH2NS6R"
+      },
+      "mode": "direct",
+      "notes": {
+        "standard": "Source à configurer : fiche PS5 Standard Amazon non validée.",
+        "pro": "Fiche directe Amazon PS5 Pro."
       }
     }
   ],

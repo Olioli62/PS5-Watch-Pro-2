@@ -1,3 +1,6 @@
-# PS5 Watch Pro V2.6
+# PS5 Watch Pro V2.7
 
-Connecteur Boulanger refait autour des données structurées JSON/JSON-LD et des objets d’offre, sans sélection de prix par proximité textuelle. Affichage vendeur + prix, détection sans plafond, seuil d’alerte jusqu’à 1 500 €.
+- Carrefour utilise des fiches produit directes Standard et Pro.
+- Amazon Pro utilise une fiche produit directe et affiche « Indisponible » quand la fiche le signale.
+- Amazon Standard et Micromania affichent « Source à configurer » au lieu de faux résultats.
+- Correctifs Boulanger structurés, vendeur + prix, détection sans plafond, Standard/Pro et seuils séparés conservés.
