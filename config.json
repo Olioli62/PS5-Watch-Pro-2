@@ -1,5 +1,5 @@
 {
-  "version": "2.9",
+  "version": "3.0",
   "model": "pro",
   "thresholds": {
     "standard": 700,
@@ -24,9 +24,10 @@
       "name": "Boulanger",
       "enabled": true,
       "urls": {
-        "standard": "https://www.boulanger.com/ref/9001068710",
+        "standard": "https://www.boulanger.com/ref/1231149",
         "pro": "https://www.boulanger.com/ref/000000000001230556"
-      }
+      },
+      "mode": "proxy"
     },
     {
       "id": "darty",
@@ -80,16 +81,6 @@
         "standard": "Source à configurer : fiche PS5 Standard Amazon non validée.",
         "pro": "Fiche directe Amazon PS5 Pro."
       }
-    },
-    {
-      "id": "cdiscount",
-      "name": "Cdiscount",
-      "enabled": true,
-      "urls": {
-        "standard": "https://www.cdiscount.com/jeux-pc-video-console/ps5/console-playstation-5-edition-standard-modele-s/f-1035001-ps5stdchassise.html",
-        "pro": "https://www.cdiscount.com/jeux-pc-video-console/ps5/console-playstation-5-pro/f-1035001-ps5prov2.html"
-      },
-      "mode": "direct"
     }
   ],
   "history": {
