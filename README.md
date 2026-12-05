@@ -1,12 +1,5 @@
-## PS5 Watch Pro V3.0
+# PS5 Watch Pro V3.1
 
-### Correction réelle des connecteurs Boulanger et Cdiscount
-Les deux sites bloquent les requêtes provenant des serveurs cloud. La V3.0 essaie d’abord l’accès direct, puis utilise ScraperAPI pour obtenir la page rendue.
+Correction complète : proxy ScraperAPI pour Darty, Fnac, Boulanger, Cdiscount, Carrefour, Amazon et Micromania ; parseurs dédiés PlayStation Direct, Boulanger, Darty, Fnac et Cdiscount ; migration forcée de la configuration persistante ; interface et cache V3.1.
 
-### Variable Railway obligatoire
-Ajoutez `SCRAPERAPI_API_KEY` dans Railway > Variables. Sans cette variable, Boulanger et Cdiscount afficheront clairement « Clé absente » au lieu d’un faux prix.
-
-### Contrôles
-- Boulanger Standard : ignore le prix reconditionné et ne conserve que « offre neuve ».
-- Cdiscount : exclut crédit, mensualités, garanties et prix de comparaison.
-- Migration automatique vers la configuration 3.0 sans perdre les seuils et l’historique.
+Railway doit contenir la variable `SCRAPERAPI_API_KEY`.

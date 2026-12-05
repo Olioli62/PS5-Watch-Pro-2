@@ -1,10 +1,1 @@
-{
-  "id": "/",
-  "name": "PS5 Watch Pro V2.7",
-  "short_name": "PS5 Watch",
-  "start_url": "/",
-  "scope": "/",
-  "display": "standalone",
-  "background_color": "#060a16",
-  "theme_color": "#070b18"
-}
+{"name": "PS5 Watch Pro", "short_name": "PS5 Watch", "start_url": "/", "display": "standalone", "background_color": "#070817", "theme_color": "#070817"}
