@@ -1,3 +1,3 @@
-# PS5 Watch Pro V3.3
+# PS5 Watch Pro V3.3.1
 
-Refonte visuelle professionnelle + correctif UX Micromania : délai maximum 18 s et statut À vérifier plutôt qu’une erreur brute. Les cartes utilisent les couleurs de marque et des monogrammes locaux, sans dépendance externe.
+V3.3 Pro + correctif Cdiscount pour les prix à 4 chiffres avec séparateur de milliers (ex. 1 300,99 €).
