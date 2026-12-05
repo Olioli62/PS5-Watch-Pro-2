@@ -1,9 +1,3 @@
-# PS5 Watch Pro V3.2.2
+# PS5 Watch Pro V3.3
 
-Version complète incluant :
-- correctif des milliers Darty/Fnac (1 349 €, 1 389,99 €) ;
-- connecteur Micromania dédié ;
-- rejet des prix de reprise, occasion, Digital lorsque Standard est demandé, jeux et accessoires ;
-- accès direct puis ScraperAPI rapide, rendu JS seulement en dernier recours ;
-- scan limité en concurrence et en durée ;
-- cache renouvelé V3.2.2.
+Refonte visuelle professionnelle + correctif UX Micromania : délai maximum 18 s et statut À vérifier plutôt qu’une erreur brute. Les cartes utilisent les couleurs de marque et des monogrammes locaux, sans dépendance externe.
