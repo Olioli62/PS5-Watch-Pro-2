@@ -1,3 +1,9 @@
-# PS5 Watch Pro V3.2 optimisée
+# PS5 Watch Pro V3.2.2
 
-Accès direct, proxy rapide, rendu JS de dernier recours, limite de 3 tâches lourdes et délais par marchand. Railway doit contenir `SCRAPERAPI_API_KEY`.
+Version complète incluant :
+- correctif des milliers Darty/Fnac (1 349 €, 1 389,99 €) ;
+- connecteur Micromania dédié ;
+- rejet des prix de reprise, occasion, Digital lorsque Standard est demandé, jeux et accessoires ;
+- accès direct puis ScraperAPI rapide, rendu JS seulement en dernier recours ;
+- scan limité en concurrence et en durée ;
+- cache renouvelé V3.2.2.
