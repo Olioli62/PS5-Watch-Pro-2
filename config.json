@@ -1,0 +1,99 @@
+{
+  "version": "2.9",
+  "model": "pro",
+  "thresholds": {
+    "standard": 700,
+    "pro": 1500
+  },
+  "lastScanAt": {
+    "standard": null,
+    "pro": null
+  },
+  "sources": [
+    {
+      "id": "psdirect",
+      "name": "PlayStation Direct",
+      "enabled": true,
+      "urls": {
+        "standard": "https://direct.playstation.com/fr-fr/hardware",
+        "pro": "https://direct.playstation.com/fr-fr/hardware"
+      }
+    },
+    {
+      "id": "boulanger",
+      "name": "Boulanger",
+      "enabled": true,
+      "urls": {
+        "standard": "https://www.boulanger.com/ref/9001068710",
+        "pro": "https://www.boulanger.com/ref/000000000001230556"
+      }
+    },
+    {
+      "id": "darty",
+      "name": "Darty",
+      "enabled": true,
+      "urls": {
+        "standard": "https://www.darty.com/nav/achat/console_jeux/univers_ps5/console_ps5/sony_ps5_standard_e.html",
+        "pro": "https://www.darty.com/nav/achat/console_jeux/univers_ps5/console_ps5/sony_ps5_pro.html"
+      }
+    },
+    {
+      "id": "fnac",
+      "name": "Fnac",
+      "enabled": true,
+      "urls": {
+        "standard": "https://www.fnac.com/Console-Sony-PS5-Slim-Edition-Standard-Blanc-et-Noir/a22038413/w-4",
+        "pro": "https://www.fnac.com/Console-Sony-PS5-Pro-Blanc-et-Noir/a20901133/w-4"
+      }
+    },
+    {
+      "id": "micromania",
+      "name": "Micromania",
+      "enabled": true,
+      "urls": {
+        "standard": "https://www.micromania.fr/search?q=console%20ps5%20standard",
+        "pro": "https://www.micromania.fr/search?q=console%20ps5%20pro"
+      },
+      "mode": "manual",
+      "note": "Source à configurer : aucune fiche console officielle fiable n’a été validée."
+    },
+    {
+      "id": "carrefour",
+      "name": "Carrefour",
+      "enabled": true,
+      "urls": {
+        "standard": "https://www.carrefour.fr/p/console-ps5-standard-sony-0711719424994",
+        "pro": "https://www.carrefour.fr/p/console-ps5-pro-sony-0711719595472"
+      },
+      "mode": "direct"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "enabled": true,
+      "urls": {
+        "standard": "",
+        "pro": "https://www.amazon.fr/Playstation-CFI-7021-PlayStation-Pro/dp/B0DJH2NS6R"
+      },
+      "mode": "direct",
+      "notes": {
+        "standard": "Source à configurer : fiche PS5 Standard Amazon non validée.",
+        "pro": "Fiche directe Amazon PS5 Pro."
+      }
+    },
+    {
+      "id": "cdiscount",
+      "name": "Cdiscount",
+      "enabled": true,
+      "urls": {
+        "standard": "https://www.cdiscount.com/jeux-pc-video-console/ps5/console-playstation-5-edition-standard-modele-s/f-1035001-ps5stdchassise.html",
+        "pro": "https://www.cdiscount.com/jeux-pc-video-console/ps5/console-playstation-5-pro/f-1035001-ps5prov2.html"
+      },
+      "mode": "direct"
+    }
+  ],
+  "history": {
+    "standard": [],
+    "pro": []
+  }
+}
