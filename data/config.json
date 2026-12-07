@@ -1,5 +1,5 @@
 {
-  "version": "3.4",
+  "version": "3.5",
   "model": "standard",
   "thresholds": {
     "standard": 700,
@@ -12,7 +12,7 @@
       "name": "PlayStation Direct",
       "urls": {
         "standard": "https://direct.playstation.com/fr-fr/hardware",
-        "pro": "https://direct.playstation.com/fr-fr/hardware"
+        "pro": "https://www.playstation.com/fr-fr/ps5/certified-refurbished-playstation-5-pro-console/product/PSD001-PSDE00356_47-RECERTIFIE3YQNSE/"
       },
       "enabled": true
     },
