@@ -1,3 +1,3 @@
-# PS5 Watch Pro V3.3.2
+# PS5 Watch Pro V3.4 Direct
 
-Correctif Cdiscount renforcé : le prix est extrait du bloc Choix 1 : PS5 Standard, puis du prix en 1 fois, plutôt que d’un montant voisin de financement ou d’option.
+ScraperAPI désactivé par défaut. Secours optionnel limité à Darty, Fnac et Cdiscount, coût plafonné à 1 crédit. Scan parallèle rapide, filtres pratiques et tri automatique par prix.
