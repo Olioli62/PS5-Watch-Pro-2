@@ -1,14 +1,11 @@
-## PS5 Watch Pro V3.6
+## PS5 Watch Pro V3.8
 
-Surveillance automatique de la PS5 Pro reconditionnee certifiee PlayStation Direct.
+V3.8 conserve la surveillance automatique et les alertes iPhone de la V3.7 et ajoute la nouvelle icône PS5 Watch Pro pour l’écran d’accueil iPhone/PWA.
 
-### Railway
-Ajoutez la variable `NTFY_TOPIC` avec un nom de topic prive et difficile a deviner.
-Optionnel: `MONITOR_INTERVAL_MS` (120000 par defaut, minimum 60000).
+Icônes incluses :
+- public/apple-touch-icon.png (180x180)
+- public/icon-192.png
+- public/icon-512.png
+- public/manifest.webmanifest
 
-Le service surveille la fiche en arriere-plan. Une notification ntfy urgente est envoyee uniquement lors du passage de indisponible a disponible. Le clic ouvre directement la fiche PlayStation.
-
-Endpoints de verification :
-- `/health`
-- `/api/monitor`
-- POST `/api/monitor/test` pour tester la notification.
+Après déploiement, supprimer l’ancien raccourci de l’écran d’accueil puis ajouter de nouveau le site pour récupérer la nouvelle icône.
